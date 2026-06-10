@@ -82,3 +82,4 @@ The Hospital Performance Dashboard with KPI transforms complex healthcare data i
 
 📌 **ScreenShots / Demos** 
 Show what the dashboards look like.
+https://github.com/akshayzinjade369-arch/Hospital-Performance-Dashboards-/blob/main/hospital%20dashboard.jpg
